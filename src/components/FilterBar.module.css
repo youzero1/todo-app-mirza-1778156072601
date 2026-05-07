@@ -1,0 +1,63 @@
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface-alt);
+  flex-wrap: wrap;
+}
+
+.count {
+  font-size: 0.8rem;
+  color: var(--color-text-light);
+  min-width: 80px;
+}
+
+.count strong {
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.filters {
+  display: flex;
+  gap: 4px;
+  flex: 1;
+  justify-content: center;
+}
+
+.filterBtn {
+  padding: 5px 14px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  border-radius: var(--radius-full);
+  color: var(--color-text-light);
+  border: 1.5px solid transparent;
+  transition: all var(--transition);
+}
+
+.filterBtn:hover {
+  color: var(--color-primary);
+  background: var(--color-primary-light);
+}
+
+.filterBtn.active {
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+  background: var(--color-primary-light);
+  font-weight: 600;
+}
+
+.clearBtn {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  transition: all var(--transition);
+  white-space: nowrap;
+}
+
+.clearBtn:hover {
+  color: var(--color-danger);
+  background: #fef2f2;
+}
